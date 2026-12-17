@@ -49,8 +49,8 @@ ollama pull nomic-embed-text
 ollama pull qwen3:4b-instruct
 
 # Clone and install
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/aish-jamdar/Local-RAG-from-Scratch.git
+cd <Local-RAG-from-Scratch>
 uv sync
 
 # Run from the project root
