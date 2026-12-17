@@ -95,11 +95,8 @@ Type a question at the `Ask:` prompt. Press `Ctrl+C` to quit.
 - There is no error handling if Ollama isn't running or a model is missing.
 - Answers don't show which chunks they came from.
 
-<div align="center">
- 
 ## Author
  
 [aish-jamdar](https://github.com/aish-jamdar)
 
 ##
-</div>
